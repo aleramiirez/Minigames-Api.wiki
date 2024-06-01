@@ -7,7 +7,7 @@
 
 ## Docker Compose
 
-[Ver archivo docker-compose.yml](https://github.com/aleramiirez/Generics/blob/main/docker-compose.yml)
+[Ver archivo docker-compose.yml](https://github.com/aleramiirez/Minigames-Api/blob/main/docker-compose.yml)
 
 - `version`: '4'. Este indica la versión de Docker Compose que se utilizará para interpretar el archivo. En este caso, se está utilizando la versión 4 de Docker Compose.
 - `services`: Aquí comienza la sección donde se definen los servicios que se ejecutarán como contenedores Docker.
