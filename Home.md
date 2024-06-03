@@ -12,4 +12,4 @@
 
 - El manejo de excepciones se realiza a través de excepciones personalizadas y un controlador global de excepciones que captura y maneja todos los errores, proporcionando respuestas HTTP adecuadas. Esto asegura que el sistema pueda manejar errores de manera eficiente y mantener una experiencia de usuario fluida.
 
-En resumen, este proyecto representa una solución integral para la gestión de usuarios y auditoría en un entorno de juego, utilizando las mejores prácticas de arquitectura de microservicios y despliegue en la nube. La combinación de Docker, GitHub Actions, RabbitMQ y Azure crea una plataforma escalable, fiable y fácil de mantener.
+> En resumen, este proyecto representa una solución integral para la gestión de usuarios y auditoría en un entorno de juego, utilizando las mejores prácticas de arquitectura de microservicios y despliegue en la nube. La combinación de Docker, GitHub Actions, RabbitMQ y Azure crea una plataforma escalable, fiable y fácil de mantener.
