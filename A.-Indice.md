@@ -22,7 +22,7 @@
    - [Tecnología](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#tecnología)
    - [Diagrama de Casos de Uso](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#diagrama-de-casos-de-uso)
    - [Diagrama de Clases](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#diagrama-de-clases)
-   - [Diagrama de Entidad-Relación](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#diagrama-entidad-relación)
+   - [Diagrama de Entidad-Relación](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#diagrama-de-entidad-relacion)
    - [Diagrama de Componentes](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#diagrama-de-componentes)
    - [Diagrama de Casos de Prueba](https://github.com/aleramiirez/Minigames-Api/wiki/H.-Diagramas#diagrama-de-casos-de-prueba)
 7. [Contribución](https://github.com/aleramiirez/Minigames-Api/wiki/I.-Contribución)
