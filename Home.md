@@ -4,7 +4,7 @@
 
 ***
 
-> Este proyecto se basa en una arquitectura de microservicios diseñada para soportar las funcionalidades esenciales de un juego, proporcionando una solución robusta y escalable. La infraestructura se compone de cinco microservicios principales: un servicio de login, un servicio de operaciones de usuario, un servicio de auditoría, una API Gateway y un Discovery Server. Cada uno de estos microservicios desempeña un papel crucial en la arquitectura general del sistema.
+Este proyecto se basa en una arquitectura de microservicios diseñada para soportar las funcionalidades esenciales de un juego, proporcionando una solución robusta y escalable. La infraestructura se compone de cinco microservicios principales: un servicio de login, un servicio de operaciones de usuario, un servicio de auditoría, una API Gateway y un Discovery Server. Cada uno de estos microservicios desempeña un papel crucial en la arquitectura general del sistema.
 
 
 <div align="center">
