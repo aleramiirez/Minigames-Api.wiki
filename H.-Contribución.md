@@ -1,5 +1,3 @@
-## Contribución
-
 ¡Gracias por considerar contribuir a nuestro proyecto! Aquí hay algunas pautas que puedes seguir:
 
 1. **Fork** el repositorio y clónalo en tu máquina local.
