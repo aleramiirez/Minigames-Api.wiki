@@ -2,7 +2,13 @@
 
 #### Alejandro Ramírez Luque, DAM
 
+
 > Este proyecto se basa en una arquitectura de microservicios diseñada para soportar las funcionalidades esenciales de un juego, proporcionando una solución robusta y escalable. La infraestructura se compone de cinco microservicios principales: un servicio de login, un servicio de operaciones de usuario, un servicio de auditoría, una API Gateway y un Discovery Server. Cada uno de estos microservicios desempeña un papel crucial en la arquitectura general del sistema.
+
+
+<div align="center">
+  <img src="https://github.com/aleramiirez/Minigames-Api/assets/121113496/a7961dd0-f755-46f2-95c8-ff1a703fb733" alt="Proyecto" width="400"/>
+</div>
 
 - El servicio de login permite a los usuarios iniciar sesión y registrarse en el juego. Este servicio se comunica con el servicio de auditoría mediante RabbitMQ, lo que garantiza que la información de inicio de sesión y registro se almacene de forma fiable. RabbitMQ actúa como un intermediario de mensajes, creando una cola donde se guardan los datos enviados por el servicio de login. Si el servicio de auditoría se cae, los mensajes se almacenan en la cola hasta que el servicio se recupere, asegurando así que la información no se pierda.
 
