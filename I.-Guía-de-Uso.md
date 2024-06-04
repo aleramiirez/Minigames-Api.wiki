@@ -1,9 +1,19 @@
 ## Postman
 
-> Para probar la funcionalidad de la API usaremos una herramienta llamada postman que hará peticiones a los distintos endpoints definidos en los `controllers` de la API. Todas las peticiones se harán el local, para probarlo desplegado cambia la palabra `localhost` por la IP que le corresponda.
+> Postman es una herramienta fundamental para probar la funcionalidad de la API. Con ella, podemos realizar peticiones a los distintos endpoints definidos en los controllers de la API y verificar su correcto funcionamiento.
 
-1. Primero probaremos si funciona el login y el registro de la api para ello añade pincha en `add request` y pon los siguientes endpoints:
-   - Registro: Introduce `http://localhost:8080/auth/register`, luego dirigete a `body`, dentro de este a `raw` y pon los datos necesarios para registrar al usuario, por ejemplo: 
+### 1. Procedimiento
+
+- **URL base**: `http://localhost:8080` (para probar en local). Reemplazar por la IP correspondiente si se prueba en un entorno desplegado.
+
+### 2. Pruebas de autenticación:
+
+- **Registro de Usuarios:**
+
+   - Endpoint: `http://localhost:8080/auth/register`
+   - Método: `POST`
+   - Body: `JSON`
+   - Ejemplo de datos:
 ``` JSON 
 {
     "username":"Salva",
@@ -11,9 +21,13 @@
 } 
 
 ```
-La petición te debería devolver algo como: 
+   - Respuesta esperada: `JSON` con información del usuario registrado.
+- **Inicio de Sesión:**
 
-   - Login: Introduce `http://localhost:8080/auth/login`, luego dirigete a `body`, dentro de este a `raw` y pon los datos necesarios para registrar al usuario, por ejemplo: 
+   - Endpoint: `http://localhost:8080/auth/login`
+   - Método: `POST`
+   - Body: `JSON`
+   - Ejemplo de datos:
 ``` JSON 
 {
     "username":"Salva",
@@ -21,9 +35,27 @@ La petición te debería devolver algo como:
 } 
 
 ```
-La petición te debería devolver algo como:
+   - Respuesta esperada: `JSON` con información del usuario logeado.
 
-2. Ahora probaremos las funciones de usuarios:
-   - Buscar Usuario: Introduce `http://localhost:8080/api/v1/users/getUser/`, al final de la ruta añadele el nombre de usuario que quieras buscar, por ejemplo, `http://localhost:8080/api/v1/users/getUser/salva`. La petición te deberia devolver algo como: 
+### 3. Pruebas de funciones de usuario:
 
-   - Subir de nivel: Introduce `http://localhost:8080/api/v1/users/levelUp`. La petición te deberia devolver algo como: 
+- **Buscar Usuario:**
+
+   - Endpoint: `http://localhost:8080/api/v1/users/getUser/ + nombre de usuario` (ej: `http://localhost:8080/api/v1/users/getUser/salva`)
+   - Método: `GET`
+   - Respuesta esperada: `JSON` con información del usuario buscado.
+
+- **Subir de Nivel:**
+
+   - Endpoint: `http://localhost:8080/api/v1/users/levelUp`
+   - Método: `PUT`
+   - Respuesta esperada: `JSON` con información sobre la actualización del nivel del usuario.
+
+ ### Notas
+
+- Adaptar los endpoints y datos de ejemplo según la estructura y requerimientos específicos de la API.
+- Utilizar Postman para explorar y probar las diferentes funcionalidades de la API de forma interactiva.
+
+### Recursos Adicionales
+
+- [Documentación de Postman](https://learning.postman.com/docs/introduction/overview/)
