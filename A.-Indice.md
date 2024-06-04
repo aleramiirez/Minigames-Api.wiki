@@ -12,6 +12,7 @@
    - [DockerFile](https://github.com/aleramiirez/Minigames-Api/wiki/E.-Docker#dockerfile)
    - [Docker Compose](https://github.com/aleramiirez/Minigames-Api/wiki/E.-Docker#docker-compose)
 5. [Automatización](https://github.com/aleramiirez/Minigames-Api/wiki/F.-Automatización)
+   - [Git Actions](https://github.com/aleramiirez/Minigames-Api/wiki/F.-Automatización#github-actions-workflow-push-docker-images-to-hub)
 6. [Diagramas](https://github.com/aleramiirez/Minigames-Api/wiki/G.-Diagramas)
    - [Tecnología](https://github.com/aleramiirez/Minigames-Api/wiki/6.-Diagramas#tecnología)
    - [Diagrama de Casos de Uso](https://github.com/aleramiirez/Minigames-Api/wiki/6.-Diagramas#diagrama-de-casos-de-uso)
