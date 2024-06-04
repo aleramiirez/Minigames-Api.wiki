@@ -2,7 +2,7 @@
    - [Justificación](https://github.com/aleramiirez/Minigames-Api/wiki/B.-Justificación-y-Objetivos#justificación)
    - [Objetivos](https://github.com/aleramiirez/Minigames-Api/wiki/B.-Justificación-y-Objetivos#objetivo)
 2. [Funcionalidad](https://github.com/aleramiirez/Minigames-Api/wiki/C.-Funcionalidad)
-3. [Tecnologías](https://github.com/aleramiirez/Minigames-Api/wiki/D.-Funcionalidad)
+3. [Tecnologías](https://github.com/aleramiirez/Minigames-Api/wiki/D.-Tecnologías)
 4. [Microservicios](https://github.com/aleramiirez/Minigames-Api/wiki/E.-Microservicios)
    - [Microservicio de Login](https://github.com/aleramiirez/Minigames-Api/wiki/E.-Microservicios#descripción-del-microservicio-de-login)
    - [Microservicio de Funciones de Usuario](https://github.com/aleramiirez/Minigames-Api/wiki/E.-Microservicios#descripción-del-microservicio-de-funciones-de-usuario)
